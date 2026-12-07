@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="/src/style.css"/>
+    <title>my-portfolio</title>
+  </head>
+
+  <body>
+    <div id="app">
+      <nav class="navbar">
+        <a href="#" class="logo">Advay Gandhi</a> 
+        <div class="nav-links">
+          <a href="#about">About Me</a>
+          <a href="#work">My Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">DEVELOPER & CREATIVE TECHNOLOGIST</p>
+            <h1> Building things <br/> for the <span> digital world.</span> </h1>
+
+            <p class="hero-description">
+              I create interactive experiences, explore the world of coding, and build stuff.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#work" class="button button-dark">
+                Explore my work 
+              </a>
+
+              <a href="#contact" class="button button-light">
+                Get in touch
+              </a>
+            </div>
+          </div>
+
+          <div id="hero-canvas"></div>
+
+          <div class="hero-footer"> 
+            <span>SCROLL TO EXPLORE </span>
+          </div>
+        </section>
+
+        <section id="about" class="content-section">
+          <p class="eyebrow">01 \\ ABOUT ME</p>
+          <h2>A little about me.</h2>
+          <p>
+            I'm a developer interested in programming, interactive
+            graphics, mathematics and cyber-security.
+          </p>
+        </section>
+
+        <section id="work" class="content-section">
+          <p class="eyebrow">02 \\ MY WORK</p>
+          <h2>Things i've built.</h2>
+          <div id="projects">
+            
+          </div>
+        </section>
+
+        <section id="contact" class="content-section">
+          <p class="eyebrow">03 \\ CONTACT</p>
+          <h2>Let's connect!!</h2>
+          <a href="mailto:mymail@gmail.com">
+            Send me an email 
+          </a>
+        </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

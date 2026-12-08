@@ -217,9 +217,7 @@ a {
   margin-bottom: 65px;
 }
 
-.section-label,
-.project-number,
-.project-tech {
+.section-label, .project-number, .project-tech {
   font-size: 10px;
   letter-spacing: 1.5px;
   color: #88847e;

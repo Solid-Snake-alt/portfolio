@@ -110,12 +110,13 @@ a {
 }
 
 .button-dark {
-    background: #282424;
+    background: #000000;
+    
     color: white;
 }
 
 .button-dark:hover {
-    background: #000000;
+  background: #282424;
 }
 
 .button-light {
@@ -274,11 +275,6 @@ a {
   align-items: center;
   justify-content: center;
   border-radius: 8px;
-}
-
-.front-card {
-  background-color: #0077ff;
-  color: white;
 }
 
 .back-card {

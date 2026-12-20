@@ -1,6 +1,7 @@
 import './style.css';
 import { scene, camera, renderer } from './three/scene.js';
 import { createSculpt } from './three/structure.js';
+import "./projects/projects.js";
 
 const sculpture = createSculpt();
 scene.add(sculpture);

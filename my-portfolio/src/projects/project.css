@@ -1,0 +1,165 @@
+.project-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    padding: 18px;
+
+    background: #f7f6f3;
+    border: 1px solid #dedbd5;
+    border-radius: 18px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.project-display {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e8e6e1;
+}
+
+.project-thumbnail {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+/* Live website */
+
+.project-iframe {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    background: white;
+}
+
+
+/* Respect the HTML hidden attribute */
+
+.project-card [hidden] {
+    display: none !important;
+}
+
+.project-description {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.project-description h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #242424;
+}
+
+.project-description p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #66635f;
+}
+
+.project-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.project-buttons button,
+.project-buttons a {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 13px 18px;
+
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: background 0.25s ease,
+                color 0.25s ease,
+                transform 0.2s ease;
+}
+
+
+/* Live Preview */
+
+.preview-button {
+    background: #dedbd5;
+    color: #292929;
+
+    border: 1px solid #dedbd5;
+}
+
+.preview-button:hover {
+    background: #cbc6bd;
+    transform: translateY(-2px);
+}
+
+
+/* Explore Project */
+
+.explore-button {
+    background: #292929;
+    color: #ffffff;
+
+    border: 1px solid #292929;
+}
+
+.explore-button:hover {
+    background: #484848;
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .project-card {
+        padding: 12px;
+        gap: 14px;
+    }
+
+    .project-description h2 {
+        font-size: 1.25rem;
+    }
+
+    .project-description p {
+        font-size: 0.88rem;
+    }
+
+    .project-buttons {
+        gap: 8px;
+    }
+
+    .project-buttons button,
+    .project-buttons a {
+        padding: 11px 8px;
+        font-size: 0.8rem;
+    }
+
+}

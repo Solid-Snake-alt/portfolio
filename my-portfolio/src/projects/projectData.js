@@ -17,6 +17,14 @@ export const projects = [
 
     {
         id: 3,
+        name: "Phalaka Yantra Simulation",
+        description: "A simulation of the Phalaka Yantra, an ancient Indian astronomical instrument.",
+        image: "/src/images/phalak.png",
+        url: "https://v2physicssla.pages.dev/"
+    },
+
+    {
+        id: 4,
         name: "Black Hole Simulation",
         description: "Exploring black holes through physics and real-time 3D graphics.",
         image: "images/black-hole-simulation.png",
@@ -24,7 +32,7 @@ export const projects = [
     },
 
     {
-        id: 4,
+        id: 5,
         name: "Calc Visualizer",
         description: "An interactive exploration of functions, derivatives and integrals.",
         image: "images/calc-visualizer.png",

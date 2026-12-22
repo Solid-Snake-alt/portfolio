@@ -19,7 +19,7 @@ export const projects = [
         id: 3,
         name: "CiviConnect Portal",
         description: "A web application for reporting and tracking local civic issues.",
-        image: "/src/images/civiconnect.png",
+        image: "/images/civiconnect.png",
         url: "https://civiconnect-e7x.pages.dev/"
     },
 
@@ -27,7 +27,7 @@ export const projects = [
         id: 4,
         name: "Pac-Man Game",
         description: "A beginner Pac-Man game built with HTML, CSS, and JavaScript.",
-        image: "/src/images/pacman.png",
+        image: "/images/pacman.png",
         url: "https://solid-snake-alt.github.io/pac-man/"
     },
 
@@ -35,7 +35,7 @@ export const projects = [
         id: 5,
         name: "Phalaka Yantra Simulation",
         description: "A simulation of the Phalaka Yantra, an ancient Indian astronomical instrument.",
-        image: "/src/images/phalak.png",
+        image: "/images/phalak.png",
         url: "https://v2physicssla.pages.dev/"
     }   
 ];

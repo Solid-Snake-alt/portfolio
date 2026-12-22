@@ -33,9 +33,9 @@ a {
 }
 
 .logo {
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 800;
-    letter-spacing: -1px;
+    letter-spacing: 2px;
 }
 
 .nav-links {
@@ -44,7 +44,7 @@ a {
 }
 
 .nav-links a {
-    font-size: 13px;
+    font-size: 17px;
     color: #666;
     transition: color 0.3s;
     gap: 20px;
@@ -73,7 +73,7 @@ a {
 .eyebrow {
     font-size: 14px;
     letter-spacing: 2px;
-    color: #888;
+    color: #6e6a6a;
     margin-bottom: 25px;
 }
 
@@ -111,8 +111,8 @@ a {
 
 .button-dark {
     background: #000000;
-    
     color: white;
+    font-family: Comic Sans Ms, Comic Sans, cursive;
 }
 
 .button-dark:hover {
@@ -121,6 +121,7 @@ a {
 
 .button-light {
     border: 1px solid #ccc;
+    font-family: Comic Sans Ms, Comic Sans, cursive;
 }
 
 .button-light:hover {

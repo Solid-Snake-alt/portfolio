@@ -6,7 +6,7 @@ import "./projects/projects.js";
 const sculpture = createSculpt();
 scene.add(sculpture);
 
-sculpture.position.set(0, 0, 0);
+sculpture.position.set(0.25, 0, 0);
 
 let previousTime = 0;
 

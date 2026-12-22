@@ -37,7 +37,7 @@ export function createSculpt() {
 
     //https://threejs.org/docs/#IcosahedronGeometry
     const icoGeometry = new THREE.IcosahedronGeometry(
-        0.29,
+        0.19,
         1
     );
 

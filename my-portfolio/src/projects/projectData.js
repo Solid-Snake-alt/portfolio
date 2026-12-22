@@ -27,7 +27,7 @@ export const projects = [
         id: 4,
         name: "Pac-Man Game",
         description: "A beginner Pac-Man game built with HTML, CSS, and JavaScript.",
-        image: "/src/images/pac-man.png",
+        image: "/src/images/pacman.png",
         url: "https://solid-snake-alt.github.io/pac-man/"
     },
 
